@@ -1,4 +1,4 @@
-name: CI - Build and Deploy
+name: CI - Build and Push Docker Image
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
 
 permissions:
   id-token: write   # for OIDC auth to AWS
-  contents: write   # to commit updated manifest back
+  contents: read   # to commit updated manifest back
 
 env:
   AWS_REGION: ap-south-1
