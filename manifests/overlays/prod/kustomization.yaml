@@ -6,3 +6,6 @@ images:
 - name: 007427784670.dkr.ecr.us-east-1.amazonaws.com/sample-app
   newName: 007427784670.dkr.ecr.us-east-1.amazonaws.com/sample-app
   newTag: 279030d
+- name: 171014298135.dkr.ecr.ap-south-1.amazonaws.com/sample-app
+  newName: 171014298135.dkr.ecr.ap-south-1.amazonaws.com/sample-app
+  newTag: 0155bc0
