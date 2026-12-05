@@ -6,6 +6,9 @@ on:
     paths:
       - 'app/**'
 
+  workflow_dispatch:
+    
+
 permissions:
   id-token: write   # for OIDC auth to AWS
   contents: write   # to commit updated manifest back
